@@ -1389,6 +1389,56 @@ a {
   margin-top: 2px;
 }
 
+/* Free Ad-Free MP3 Rescue Kit Banner */
+.rescue-kit-panel {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  border-color: rgba(229, 186, 107, 0.34);
+  background: linear-gradient(135deg, rgba(26, 40, 64, 0.84), rgba(11, 19, 32, 0.92));
+}
+
+.rescue-kit-copy {
+  flex: 1 1 280px;
+}
+
+.rescue-kit-title {
+  margin: 6px 0 4px;
+  font-family: var(--font-serif);
+  font-size: 1.18rem;
+  font-weight: 600;
+  color: var(--text-primary);
+}
+
+.rescue-kit-desc {
+  margin: 0;
+  font-size: 0.9rem;
+  line-height: 1.55;
+  color: var(--text-secondary);
+}
+
+.rescue-kit-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 11px 20px;
+  border-radius: 999px;
+  background: var(--gold-main);
+  color: #0B1320;
+  font-weight: 600;
+  font-size: 0.92rem;
+  text-decoration: none;
+  white-space: nowrap;
+  transition: transform 0.2s ease, background 0.2s ease;
+}
+
+.rescue-kit-btn:hover {
+  background: var(--gold-bright);
+  transform: translateY(-1px);
+}
+
 /* Accessibility: Reduced Motion */
 @media (prefers-reduced-motion: reduce) {
   *,

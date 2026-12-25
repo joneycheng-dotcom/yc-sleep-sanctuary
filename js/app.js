@@ -50,6 +50,11 @@
       openOnYoutube: 'Listen Fullscreen on YouTube',
       openPlaylistOnYoutube: 'Open Sleep Playlist on YouTube',
       subscribeChannel: 'Subscribe to YC Meditation Music',
+      rescueKitLabel: 'FREE OFFLINE GIFT · AD-FREE SLEEP',
+      rescueKitTitle: 'Hate YouTube Ads Waking You Up at 3 AM?',
+      rescueKitDesc:
+        'Get 3 ad-free 90-minute sleep tracks (MP3, -20 LUFS) + a 5-minute overthinking reset guide for airplane-mode listening.',
+      rescueKitCta: 'Get Free 3-Track MP3 Kit →',
       adBadge: 'MINDFUL SPONSOR · AD SLOT',
       adPlaceholderText:
         'Reserved responsive Google AdSense slot (placed calmly below the sleep experience). Enable in data/config.js when ready.',
@@ -118,6 +123,11 @@
       copyShort: '複製',
       musicLabel: '今夜專屬助眠聲景 · YC Meditation Music',
       openOnYoutube: '在 YouTube 全螢幕聆聽',
+      rescueKitLabel: '免費離線禮物 · 零廣告深眠',
+      rescueKitTitle: '怕半夜被 YouTube 廣告吵醒嗎？',
+      rescueKitDesc:
+        '免費領取 3 首 90 分鐘無廣告深眠 MP3（-20 LUFS，支援飛航模式關螢幕播放）＋ 5 分鐘睡前關機卡。',
+      rescueKitCta: '免費領取 3 首無廣告 MP3 →',
       openPlaylistOnYoutube: '在 YouTube 開啟完整助眠清單',
       subscribeChannel: '訂閱 YC Meditation Music',
       adBadge: '靜謐贊助位 · AD SLOT',
