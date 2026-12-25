@@ -1,0 +1,446 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>YC Sleep Sanctuary · Nightly Bedtime Card | YC Meditation Music</title>
+  <meta name="description" content="Draw a gentle nightly bedtime card paired with calming sleep music from YC Meditation Music. Quiet your overthinking mind and drift into deep, peaceful sleep." />
+  <link rel="canonical" href="https://yc-sleep-sanctuary.pages.dev/" />
+  <meta property="og:title" content="YC Sleep Sanctuary · Nightly Bedtime Card" />
+  <meta property="og:description" content="Quiet your racing mind · Draw a calming bedtime card paired with sleep music from YC Meditation Music." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://yc-sleep-sanctuary.pages.dev/" />
+  <meta property="og:site_name" content="YC Sleep Sanctuary" />
+  <meta property="og:image" content="https://yc-sleep-sanctuary.pages.dev/assets/cards/card-01.jpg" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="YC Sleep Sanctuary · Nightly Bedtime Card" />
+  <meta name="twitter:description" content="Draw a calming bedtime card paired with 90-minute & 8-hour low-stimulation sleep soundscapes from YC Meditation Music." />
+  <meta name="twitter:image" content="https://yc-sleep-sanctuary.pages.dev/assets/cards/card-01.jpg" />
+  <meta name="theme-color" content="#0B1320" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "WebApplication",
+        "name": "YC Sleep Sanctuary",
+        "url": "https://yc-sleep-sanctuary.pages.dev/",
+        "applicationCategory": "HealthApplication",
+        "operatingSystem": "Web",
+        "inLanguage": ["en", "zh-TW"],
+        "isAccessibleForFree": true,
+        "description": "Free nightly bedtime calming card ritual, 10-second breathing guide, and low-stimulation sleep music soundscapes from YC Meditation Music.",
+        "creator": {
+          "@type": "Organization",
+          "name": "YC Meditation Music",
+          "url": "https://www.youtube.com/@MeditationMusic_YC"
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "How does YC Sleep Sanctuary help quiet racing thoughts before bed?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "It pairs a 10-second paced breathing ritual with one gentle bedtime reflection card and an uninterrupted, low-stimulation sleep soundscape (-20 LUFS) so your mind can shift out of daytime problem-solving mode."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Are the sleep soundscapes free and safe for overnight listening?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes. All 6 soundscapes connect directly to curated 90-minute sleep cycle and 8-hour all-night playlists from YC Meditation Music, mastered with steady low volume and dark visuals."
+            }
+          }
+        ]
+      }
+    ]
+  }
+  </script>
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+  <meta name="apple-mobile-web-app-title" content="YC Sleep" />
+
+  <link rel="manifest" href="./manifest.webmanifest" />
+  <link rel="icon" type="image/png" sizes="32x32" href="./assets/icons/favicon-32.png" />
+  <link rel="apple-touch-icon" sizes="180x180" href="./assets/icons/apple-touch-icon-180.png" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,400&family=Noto+Sans+TC:wght@300;400;500;600&family=Noto+Serif+TC:wght@400;500;600&family=Plus+Jakarta+Sans:wght@300;400;500;600&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="./css/styles.css" />
+</head>
+<body>
+  <!-- Deep Starfield Ambient Canvas -->
+  <canvas id="starfield" class="starfield-canvas" aria-hidden="true"></canvas>
+  <div class="ambient-halo ambient-halo--top" aria-hidden="true"></div>
+  <div class="ambient-halo ambient-halo--bottom" aria-hidden="true"></div>
+
+  <!-- Top Navigation -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#top" class="brand-lockup" id="brandHomeBtn" aria-label="YC Sleep Sanctuary Home">
+        <span class="brand-emblem" aria-hidden="true">
+          <svg viewBox="0 0 36 36" width="28" height="28" fill="none">
+            <path d="M21 5.5A12.5 12.5 0 1 0 30.2 24.4A9.8 9.8 0 1 1 21 5.5Z" stroke="currentColor" stroke-width="1.5" fill="currentColor" fill-opacity="0.14"/>
+            <path d="M25.5 9L26.5 12L29.5 13L26.5 14L25.5 17L24.5 14L21.5 13L24.5 12Z" fill="currentColor"/>
+          </svg>
+        </span>
+        <span class="brand-text">
+          <span class="brand-name" data-i18n="brandName">YC Sleep Sanctuary</span>
+          <span class="brand-sub" data-i18n="brandSub">NIGHTLY BEDTIME CARD · YC MEDITATION MUSIC</span>
+        </span>
+      </a>
+
+      <nav class="header-actions" aria-label="Utilities">
+        <button type="button" class="pill-btn" id="collectionBtn" aria-haspopup="dialog">
+          <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true">
+            <polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/>
+          </svg>
+          <span data-i18n="collectionLabel">Night Gallery</span>
+          <span class="badge-count" id="collectionCount">0/36</span>
+        </button>
+
+        <div class="lang-switch" role="group" aria-label="Language switcher">
+          <button type="button" class="lang-btn is-active" data-lang="en" aria-pressed="true">EN</button>
+          <button type="button" class="lang-btn" data-lang="zh" aria-pressed="false">繁中</button>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top" class="main-stage">
+    <!-- ==================== STAGE 1: DRAW SANCTUARY ==================== -->
+    <section id="drawStage" class="stage-section container" aria-labelledby="heroTitle">
+      <div class="hero-copy">
+        <p class="eyebrow-tag">
+          <span class="eyebrow-dot" aria-hidden="true"></span>
+          <span id="todayDateLabel"></span>
+        </p>
+        <h1 id="heroTitle" class="hero-title" data-i18n="heroTitle">Quiet Your Mind, Drift Into Deep Sleep</h1>
+        <p class="hero-subtitle" data-i18n="heroSubtitle">
+          Leave today’s noise and overthinking at the door. Take one slow breath, draw a calming bedtime card, and let a matched YC Meditation Music soundscape carry you softly into sleep.
+        </p>
+
+        <!-- Optional 10s Breathing Micro-Ritual -->
+        <div class="ritual-bar">
+          <button type="button" class="ghost-btn" id="breathToggleBtn">
+            <svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true">
+              <circle cx="12" cy="12" r="9"/>
+              <circle cx="12" cy="12" r="4" stroke-dasharray="2 3"/>
+            </svg>
+            <span data-i18n="breathBtn">10-Second Bedtime Breath</span>
+          </button>
+
+          <button type="button" class="ghost-btn is-hidden" id="viewTodayCardBtn">
+            <svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true">
+              <path d="M12 3l1.9 5.8L20 10.5l-4.8 3.6L16.9 20 12 16.5 7.1 20l1.7-5.9L4 10.5l6.1-1.7z"/>
+            </svg>
+            <span data-i18n="viewTodayBtn">View Tonight’s Card</span>
+          </button>
+        </div>
+
+        <!-- Expanding Breathing Orb Panel -->
+        <div id="breathPanel" class="breath-panel is-hidden" aria-live="polite">
+          <div class="breath-orb-wrap">
+            <div class="breath-ring breath-ring--outer"></div>
+            <div class="breath-ring breath-ring--inner" id="breathOrb"></div>
+            <span class="breath-text" id="breathPrompt">Inhale softly…</span>
+          </div>
+          <p class="breath-caption" id="breathCaption" data-i18n="breathCaption">
+            Follow the moonlight orb and let your jaw and shoulders soften completely
+          </p>
+        </div>
+      </div>
+
+      <!-- Interactive Fan Deck -->
+      <div class="deck-area">
+        <p class="deck-hint" data-i18n="deckHint">Take a slow breath and tap the card that calls to you tonight</p>
+
+        <div class="card-fan" id="cardFan" role="list" aria-label="Bedtime card deck">
+          <!-- 5 selectable celestial cards injected via JS -->
+        </div>
+
+        <div class="draw-cta-wrap">
+          <button type="button" class="primary-cta" id="quickDrawBtn">
+            <span class="cta-shimmer" aria-hidden="true"></span>
+            <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true">
+              <path d="M12 2L14.4 9.6L22 12L14.4 14.4L12 22L9.6 14.4L2 12L9.6 9.6L12 2Z"/>
+            </svg>
+            <span data-i18n="quickDrawCta">Draw Tonight’s Sleep Card</span>
+          </button>
+          <p class="loop-microcopy" data-i18n="loopMicrocopy">
+            Paired with calming sleep soundscapes from YC Meditation Music · Save as an IG Story card
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== STAGE 2: REVEAL & MUSIC LOOP ==================== -->
+    <section id="revealStage" class="stage-section container is-hidden" aria-live="polite">
+      <div class="reveal-topbar">
+        <button type="button" class="back-link" id="backToDeckBtn">
+          <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true">
+            <path d="M19 12H5M12 19l-7-7 7-7"/>
+          </svg>
+          <span data-i18n="backToDeck">Back to Card Deck</span>
+        </button>
+        <span class="reveal-status-pill" id="revealSoundscapePill">Rain & Soft Piano · Sleep Pairing</span>
+      </div>
+
+      <div class="reveal-grid">
+        <!-- Left Column: The Illuminated Sleep Card -->
+        <div class="oracle-showcase">
+          <div class="oracle-card-scene" id="oracleCardScene">
+            <div class="oracle-card-3d" id="oracleCard3d">
+              <!-- Card Back -->
+              <div class="oracle-face oracle-face--back" aria-hidden="true">
+                <div class="card-back-ornament"></div>
+              </div>
+              <!-- Card Front -->
+              <div class="oracle-face oracle-face--front" id="oracleCardFront">
+                <div class="card-artwork-layer" id="cardArtworkLayer" aria-hidden="true"></div>
+                <div class="card-corner card-corner--tl"></div>
+                <div class="card-corner card-corner--tr"></div>
+                <div class="card-corner card-corner--bl"></div>
+                <div class="card-corner card-corner--br"></div>
+
+                <div class="card-top-meta">
+                  <span class="card-roman" id="cardRoman">I</span>
+                  <span class="card-freq-tag" id="cardSoundscapeTag">Ocean Waves</span>
+                </div>
+
+                <div class="card-symbol-stage" id="cardSymbolStage"></div>
+
+                <div class="card-title-block">
+                  <p class="card-archetype" id="cardArchetype">Permission to Pause</p>
+                  <h2 class="card-name" id="cardName">Moonlight Reset</h2>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Quick Action Buttons Under Card -->
+          <div class="card-action-bar">
+            <button type="button" class="primary-cta primary-cta--compact" id="downloadStoryBtn">
+              <svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true">
+                <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/>
+                <polyline points="7 10 12 15 17 10"/>
+                <line x1="12" y1="15" x2="12" y2="3"/>
+              </svg>
+              <span data-i18n="downloadStory">Save IG Story Sleep Card</span>
+            </button>
+
+            <div class="secondary-action-row">
+              <button type="button" class="secondary-btn" id="copyShareBtn">
+                <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true">
+                  <rect x="9" y="9" width="13" height="13" rx="2" ry="2"/>
+                  <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/>
+                </svg>
+                <span data-i18n="copyShare">Copy Share Caption</span>
+              </button>
+
+              <button type="button" class="secondary-btn" id="redrawBtn">
+                <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true">
+                  <polyline points="23 4 23 10 17 10"/>
+                  <path d="M20.49 15a9 9 0 1 1-2.12-9.36L23 10"/>
+                </svg>
+                <span data-i18n="redrawBtn">Draw Another Card</span>
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Right Column: Bedtime Guidance + YC Meditation Music Embed -->
+        <div class="guidance-column">
+          <!-- Whisper Message -->
+          <article class="glass-panel whisper-panel">
+            <div class="panel-label">
+              <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true">
+                <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/>
+              </svg>
+              <span data-i18n="whisperLabel">Tonight’s Bedtime Note</span>
+            </div>
+            <p class="whisper-text" id="cardWhisper"></p>
+          </article>
+
+          <!-- Tension -> Calm Unwind Bridge -->
+          <article class="glass-panel shift-panel">
+            <div class="panel-label">
+              <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true">
+                <polyline points="23 6 13.5 15.5 8.5 10.5 1 18"/>
+                <polyline points="17 6 23 6 23 12"/>
+              </svg>
+              <span data-i18n="shiftLabel">Unwind Your Night · From Tension to Rest</span>
+            </div>
+
+            <div class="shift-grid">
+              <div class="shift-box shift-box--3d">
+                <span class="shift-badge shift-badge--3d" data-i18n="releaseLabel">Let Go of Tonight’s Tension</span>
+                <p id="cardRelease"></p>
+              </div>
+
+              <div class="shift-arrow" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.6">
+                  <path d="M5 12h14M13 5l7 7-7 7"/>
+                </svg>
+              </div>
+
+              <div class="shift-box shift-box--5d">
+                <span class="shift-badge shift-badge--5d" data-i18n="restLabel">Rest Into Deep Calm</span>
+                <p id="cardRest"></p>
+              </div>
+            </div>
+          </article>
+
+          <!-- Bedtime Affirmation -->
+          <article class="glass-panel affirmation-panel">
+            <div class="affirmation-head">
+              <div class="panel-label">
+                <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true">
+                  <path d="M12 2L14.4 9.6L22 12L14.4 14.4L12 22L9.6 14.4L2 12L9.6 9.6L12 2Z"/>
+                </svg>
+                <span data-i18n="affirmationLabel">Bedtime Affirmation (Whisper Softly Three Times)</span>
+              </div>
+              <button type="button" class="icon-text-btn" id="copyAffirmationBtn">
+                <span data-i18n="copyShort">Copy</span>
+              </button>
+            </div>
+            <blockquote class="affirmation-quote" id="cardAffirmation"></blockquote>
+          </article>
+
+          <!-- Direct YouTube Sleep Soundscape Embed -->
+          <article class="glass-panel music-panel" aria-labelledby="musicPanelHeading">
+            <div class="music-header">
+              <div>
+                <div class="panel-label">
+                  <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true">
+                    <path d="M9 18V5l12-2v13"/>
+                    <circle cx="6" cy="18" r="3"/>
+                    <circle cx="18" cy="16" r="3"/>
+                  </svg>
+                  <span data-i18n="musicLabel">Matched Sleep Soundscape · YC Meditation Music</span>
+                </div>
+                <h3 id="musicPanelHeading" class="music-title"></h3>
+                <p class="music-subtitle" id="musicSubtitle"></p>
+              </div>
+              <span class="music-freq-chip" id="musicSoundscapeChip">Rain & Soft Piano</span>
+            </div>
+
+            <div class="youtube-frame-wrap">
+              <div id="youtubePlayerMount" class="youtube-player-mount" aria-label="YC Meditation Music Sleep Soundscape"></div>
+            </div>
+
+            <div class="music-footer">
+              <p class="music-tip" id="musicNote"></p>
+              <div class="music-links">
+                <a id="openYoutubeVideoLink" href="#" target="_blank" rel="noopener noreferrer" class="secondary-btn">
+                  <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true">
+                    <polygon points="5 3 19 12 5 21 5 3"/>
+                  </svg>
+                  <span data-i18n="openOnYoutube">Listen Fullscreen on YouTube</span>
+                </a>
+                <a id="subscribeChannelLink" href="#" target="_blank" rel="noopener noreferrer" class="channel-cta-btn">
+                  <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true">
+                    <path d="M18 8A6 6 0 0 0 6 8c0 7-3 9-3 9h18s-3-2-3-9"/>
+                    <path d="M13.73 21a2 2 0 0 1-3.46 0"/>
+                  </svg>
+                  <span data-i18n="subscribeChannel">Subscribe to YC Meditation Music</span>
+                </a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== NON-INTRUSIVE AD SLOT (MONETIZATION) ==================== -->
+    <aside class="container ad-section" id="adSection" aria-label="Sponsor space">
+      <div class="ad-slot-shell" id="adSlotContainer">
+        <span class="ad-slot-badge" data-i18n="adBadge">MINDFUL SPONSOR · AD SLOT</span>
+        <p class="ad-slot-copy" data-i18n="adPlaceholderText">
+          Reserved responsive Google AdSense slot (placed calmly below the sleep experience). Enable in data/config.js when ready.
+        </p>
+      </div>
+    </aside>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="pwa-install-wrap" id="pwaInstallWrap">
+        <button type="button" class="pwa-install-btn" id="installAppBtn">
+          <img src="./assets/icons/icon-192.png" alt="" class="pwa-install-icon" width="22" height="22" />
+          <span data-i18n="installAppBtn">Add to Home Screen (App Mode)</span>
+        </button>
+      </div>
+      <p class="footer-tagline" data-i18n="footerTagline">
+        Wishing you a calm mind and a deep, restful sleep tonight · 願你今晚放下紛擾，安穩好眠。
+      </p>
+      <p class="footer-meta">
+        <span id="footerBrand">YC Sleep Sanctuary</span> · <span data-i18n="footerNote">Created by YC Meditation Music for calm relaxation and bedtime rest</span> · <a href="./guides/" style="color:#E5BA6B;text-decoration:none;">Sleep Guides</a>
+      </p>
+    </div>
+  </footer>
+
+  <!-- ==================== PWA INSTALL GUIDE MODAL ==================== -->
+  <div id="installGuideModal" class="modal-backdrop is-hidden" role="dialog" aria-modal="true" aria-labelledby="installGuideTitle">
+    <div class="modal-card modal-card--compact">
+      <div class="modal-header">
+        <div class="install-modal-brand">
+          <img src="./assets/icons/icon-192.png" alt="YC Sleep" class="install-modal-appicon" width="52" height="52" />
+          <div>
+            <h2 id="installGuideTitle" class="modal-title" data-i18n="installGuideTitle">Add YC Sleep to Your Home Screen</h2>
+            <p class="modal-subtitle" data-i18n="installGuideSubtitle">Open fullscreen like an app every night — free, no app store needed.</p>
+          </div>
+        </div>
+        <button type="button" class="icon-close-btn" id="closeInstallGuideBtn" aria-label="Close">
+          <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8">
+            <line x1="18" y1="6" x2="6" y2="18"/>
+            <line x1="6" y1="6" x2="18" y2="18"/>
+          </svg>
+        </button>
+      </div>
+      <ol class="install-steps" id="installStepsList"></ol>
+    </div>
+  </div>
+
+  <!-- ==================== COLLECTION MODAL ==================== -->
+  <div id="collectionModal" class="modal-backdrop is-hidden" role="dialog" aria-modal="true" aria-labelledby="collectionTitle">
+    <div class="modal-card">
+      <div class="modal-header">
+        <div>
+          <h2 id="collectionTitle" class="modal-title" data-i18n="collectionTitle">Nightly Sleep Gallery</h2>
+          <p class="modal-subtitle" id="collectionProgressText"></p>
+        </div>
+        <button type="button" class="icon-close-btn" id="closeCollectionBtn" aria-label="Close">
+          <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8">
+            <line x1="18" y1="6" x2="6" y2="18"/>
+            <line x1="6" y1="6" x2="18" y2="18"/>
+          </svg>
+        </button>
+      </div>
+      <div class="collection-grid" id="collectionGrid"></div>
+    </div>
+  </div>
+
+  <!-- Toast Notification -->
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+  <!-- Scripts (Classic order works both via double-click file:// and web hosting) -->
+  <script src="./data/config.js"></script>
+  <script src="./data/cards.js"></script>
+  <script src="./js/symbols.js"></script>
+  <script src="./js/storyCard.js"></script>
+  <script src="./js/app.js"></script>
+
+  <!-- Cloudflare Web Analytics -->
+  <script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "1c4a4846ee7f4730852f126b8db8b935"}'></script>
+  <!-- End Cloudflare Web Analytics -->
+</body>
+</html>

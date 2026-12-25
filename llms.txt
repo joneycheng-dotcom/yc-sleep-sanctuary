@@ -1,0 +1,23 @@
+# YC Sleep Sanctuary (YC Meditation Music)
+
+> Free nightly bedtime card ritual, 10-second breathing guide, and low-stimulation sleep soundscapes (-20 LUFS) curated for insomnia relief, 3 AM overthinking, and uninterrupted overnight rest.
+
+## Core Experience
+- [Home · Nightly Bedtime Card Sanctuary](https://yc-sleep-sanctuary.pages.dev/): Interactive 10-second bedtime breath + 36 bilingual (EN/ZH) sleep cards paired with YouTube sleep playlists.
+- [YouTube Channel · @MeditationMusic_YC](https://www.youtube.com/@MeditationMusic_YC): 90-minute sleep cycle and 8-hour all-night sleep videos with dark, low-glare visuals.
+
+## 6 Curated Sleep Soundscapes
+- **Rain & Soft Piano** (`rainPiano`): Rain Sounds for Deep Sleep · Cozy Night Playlist — https://www.youtube.com/playlist?list=PLW-RjVscYgB0
+- **Ocean Waves · 432Hz** (`oceanWater`): Ocean Waves & Deep Sea Sleep · Restorative Playlist — https://www.youtube.com/playlist?list=PLNNCo3Oi3Cmo
+- **Quiet Forest Night** (`forestNight`): Forest & Nature Sounds for Sleep · Quiet Night Playlist — https://www.youtube.com/playlist?list=PLGNDx14FBIOk
+- **Cozy Fireplace · 528Hz** (`cozyFireplace`): Cozy Winter Night & Fireplace Sleep · Warm Sanctuary — https://www.youtube.com/@MeditationMusic_YC
+- **Singing Bowls & Zen** (`singingBowls`): Singing Bowls, Zen & Stream Sleep · Mindful Stillness — https://www.youtube.com/playlist?list=PLbqdFCMdqVmo
+- **Deep Space · All Night** (`deepSpace`): Night Sky & Cosmic Sleep Music · Weightless Drift — https://www.youtube.com/playlist?list=PLKtxtlW1c0Uo
+
+## Sleep & Insomnia Guides (AEO Resources)
+- [Can't Sleep at 3 AM? How to Quiet Replay Thoughts in 5 Minutes | YC Sleep Sanctuary](https://yc-sleep-sanctuary.pages.dev/guides/cant-sleep-at-3am-replaying-thoughts/)
+- [How to Listen to 8-Hour Sleep Music Without Ads Waking You Up | YC Sleep Sanctuary](https://yc-sleep-sanctuary.pages.dev/guides/listen-to-sleep-music-without-ads/)
+- [Sunday Night Anxiety Before Bed: A Gentle 90-Minute Calm Reset | YC Sleep Sanctuary](https://yc-sleep-sanctuary.pages.dev/guides/sunday-night-anxiety-before-bed-reset/)
+
+## Free Offline Resource
+- **The Ad-Free 3 AM Sleep Rescue Kit (3 Free 90-Min MP3s)**: 3 ad-free 90-minute sleep tracks (Rain Piano, 432Hz Deep Ocean, Cozy Fireplace) mastered at -20 LUFS for airplane-mode offline listening, plus a 1-page 5-Minute Overthinking Shutdown guide.

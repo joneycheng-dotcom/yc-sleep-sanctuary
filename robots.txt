@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://yc-sleep-sanctuary.pages.dev/sitemap.xml

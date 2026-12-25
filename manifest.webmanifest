@@ -1,0 +1,32 @@
+{
+  "name": "YC Sleep Sanctuary",
+  "short_name": "YC Sleep",
+  "description": "Draw a nightly bedtime calming card paired with sleep soundscapes from YC Meditation Music.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#0B1320",
+  "theme_color": "#0B1320",
+  "categories": ["lifestyle", "health", "wellness"],
+  "icons": [
+    {
+      "src": "./assets/icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./assets/icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./assets/icons/icon-512-maskable.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}
